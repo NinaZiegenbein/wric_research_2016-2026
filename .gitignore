@@ -216,3 +216,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local debugging/preview scratch (server logs, downloaded exports, screenshots)
+.tmp/
+
