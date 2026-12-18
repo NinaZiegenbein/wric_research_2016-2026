@@ -3,7 +3,7 @@
 /* =================================================================
    Config
 ================================================================= */
-const BUILD_VERSION = 'v15';
+const BUILD_VERSION = 'v16';
 const DATA_URL = 'data_extraction_polished.csv?' + BUILD_VERSION;
 
 const COLUMN_GROUPS = [
@@ -3038,7 +3038,8 @@ function setupSidebarMobile() {
    Misc buttons
 ================================================================= */
 const PAPER_CITATION = 'Ziegenbein N, Hohwü Voigt J, Fogh Rubenius SE, Maleckar MM, Løkke Funck K, Piaggi P, Chen KY, Hulman A, Jessen N. '
-  + 'Mapping Whole-Room Indirect Calorimetry Research and Reporting Practices: A Systematic Scoping Review. Manuscript in preparation.';
+  + 'Mapping Whole-Room Indirect Calorimetry Research and Reporting Practices, 2016–2026: A Systematic Scoping Review. '
+  + 'Zenodo; 2026. Preprint. doi:10.5281/zenodo.25384568';
 
 function setupMiscButtons() {
   $('#resetFilters').addEventListener('click', resetFilters);
