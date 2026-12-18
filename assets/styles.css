@@ -180,21 +180,6 @@ a { color: var(--accent); }
 }
 .topbar-left { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
 .topbar h1 { font-size: 17px; letter-spacing: -0.01em; }
-.draft-badge {
-  font-size: 11px;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  color: #9a6b00;
-  background: #fdf0d5;
-  border: 1px solid rgba(154,107,0,0.25);
-  padding: 3px 8px;
-  border-radius: 999px;
-}
-:root[data-theme="dark"] .draft-badge { color: #f3c463; background: #362a10; border-color: rgba(243,196,99,0.25); }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .draft-badge { color: #f3c463; background: #362a10; border-color: rgba(243,196,99,0.25); }
-}
 .topbar-right { display: flex; align-items: center; gap: 10px; }
 .paper-count { color: var(--text-secondary); font-size: 13px; white-space: nowrap; }
 .paper-count strong { color: var(--text-primary); font-variant-numeric: tabular-nums; }
@@ -860,6 +845,5 @@ tbody tr:last-child td { border-bottom: none; }
   .main { padding: 16px; }
   .topbar { padding: 12px 16px; }
   .topbar h1 { font-size: 15px; }
-  .draft-badge { display: none; }
   .barchart-row { grid-template-columns: 100px 1fr 40px; }
 }

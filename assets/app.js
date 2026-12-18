@@ -3,7 +3,7 @@
 /* =================================================================
    Config
 ================================================================= */
-const BUILD_VERSION = 'v14';
+const BUILD_VERSION = 'v15';
 const DATA_URL = 'data_extraction_polished.csv?' + BUILD_VERSION;
 
 const COLUMN_GROUPS = [
